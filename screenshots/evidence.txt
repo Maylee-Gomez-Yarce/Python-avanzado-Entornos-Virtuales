@@ -1,0 +1,33 @@
+# Dentro de la carpeta actual se subiran las evidencias correspondientes al desarrollo del trabajo.
+
+Nota: las evidencias se van a subir en un segundo commit al repositorio correspondiente para primero realizar una validación de cada una de las evidencias y verificar que cada una cumpla con los requerimientos solicitados.
+
+# 📸 Evidencias de Aprendizaje (Capturas de Pantalla)
+
+### 1. Creación del Entorno Virtual
+> *Captura de pantalla ejecutando el comando `python -m venv venv` en la terminal de VS Code.*
+
+```text
+[ CAPTURA DE PANTALLA 1: Creación de la carpeta aislada venv ]
+```
+
+### 2. Instalación de Dependencias
+> *Captura de pantalla instalando dependencias con `pip install python-dotenv` y congelando `requirements.txt`.*
+
+```text
+[ CAPTURA DE PANTALLA 2: Instalación de dependencias en el entorno virtual ]
+```
+
+### 3. Ejecución del Sistema Interactiva
+> *Captura de pantalla ejecutando `python main.py` con el menú interactivo desplegado en consola.*
+
+```text
+[ CAPTURA DE PANTALLA 3: Interfaz CLI en consola registrando y listando usuarios ]
+```
+
+### 4. Uso y Lectura de Variables de Entorno (`.env`)
+> *Captura de pantalla ejecutando la Opción 4 del menú mostrando los datos cargados desde el archivo `.env`.*
+
+```text
+[ CAPTURA DE PANTALLA 4: Impresión de las variables APP_NAME, APP_VERSION y ADMIN_USER desde .env ]
+```

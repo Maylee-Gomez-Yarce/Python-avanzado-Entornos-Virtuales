@@ -1,0 +1,27 @@
+# Entornos Virtuales (Virtual Environments)
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Archivos de Variables de Entorno Locales (Sensibles)
+.env
+!.env.example
+
+# Archivos compilados y Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Configuración de Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de logs y temporales
+*.log
+scratch/
